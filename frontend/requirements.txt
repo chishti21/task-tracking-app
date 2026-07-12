@@ -1,0 +1,5 @@
+streamlit==1.54.0
+requests==2.32.4
+pillow>=12.2.0
+fastapi>=0.120.0
+psycopg[binary]>=3.2.10
